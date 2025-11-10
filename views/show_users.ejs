@@ -1,0 +1,31 @@
+<!-- jitny form my box hogy os sy ek zda rkhna hain id k liye -->
+<%- include("partials/header") %>
+<table>
+  <tr>
+    <th colspan="8">User Record</th>
+  </tr>
+  <tr>
+    <th>Username</th>
+    <th>Email</th>
+    <th>password</th>
+    <th>phone</th>
+    <th>address</th>
+    <th colspan="2">Action</th>
+  </tr>
+  <% userResult.forEach((user)=>{%>
+  <tr>
+    <td><%= user.username %></td>
+    <td><%= user.email %></td>
+    <td><%= user.password %></td>
+    <td><%= user.phone %></td>
+    <td><%= user.address %></td>
+    <td>
+      <a href="update_data/<%= user._id %>"><button>update</button></a>
+    </td>
+    <td>
+      <a href="delete_data/<%= user._id %>"><button>delete</button></a>
+    </td>
+  </tr>
+  <%});%>
+</table>
+<%- include("partials/footer") %>

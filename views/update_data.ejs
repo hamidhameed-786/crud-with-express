@@ -1,0 +1,42 @@
+<%- include("partials/header") %>
+<h2>Update data</h2>
+<form action="/update/<%= userResult._id %>" method="post">
+  <label for="username">Enter the name:</label>
+  <input
+    type="text"
+    name="username"
+    id="username"
+    value="<%= userResult.username %>"
+  />
+  <br /><br />
+
+  <label for="email">Enter the email:</label>
+  <input type="email" name="email" id="email" value="<%= userResult.email %>" />
+  <br /><br />
+
+  <label for="password">enter the password:</label>
+  <input
+    type="password"
+    name="password"
+    id="password"
+    value="<%= userResult.password %>"
+  />
+  <br /><br />
+
+  <label for="phone">enter the phone:</label>
+  <input type="tel" name="phone" id="phone" value="<%= userResult.phone %>" />
+  <br /><br />
+
+  <label for="address">enter the address:</label>
+  <input
+    type="address"
+    name="address"
+    id="address"
+    value="<%= userResult.address %>"
+  />
+
+  <br /><br />
+
+  <input type="submit" value="Update" />
+</form>
+<%- include("partials/footer") %>
